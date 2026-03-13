@@ -1,0 +1,31 @@
+{
+  "name": "vercel-ai-sdk-example",
+  "version": "1.0.0",
+  "description": "Before/after OTLP tracing examples for Vercel AI SDK",
+  "scripts": {
+    "before": "tsx src/before.ts",
+    "after": "tsx src/after.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "vercel-ai-sdk",
+    "opentelemetry",
+    "otlp",
+    "promptlayer"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@ai-sdk/openai": "^3.0.41",
+    "@opentelemetry/api": "^1.9.0",
+    "@opentelemetry/auto-instrumentations-node": "^0.71.0",
+    "@opentelemetry/exporter-trace-otlp-http": "^0.213.0",
+    "@opentelemetry/sdk-node": "^0.213.0",
+    "ai": "^6.0.116",
+    "dotenv": "^17.3.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "zod": "^4.3.6"
+  }
+}
